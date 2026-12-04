@@ -1,0 +1,25 @@
+Ashok Yarra: Gemini test-image generation request (10 independent scenes, no text labels, no collages).
+Purpose: Qualitative out-of-distribution generalisation test of the frozen, validation-selected decoder capacity model.
+Focus: Fine structural contours, thin chair legs/spindles, clock dials, overlapping instances, and diverse rendering styles (photorealistic, cartoon, painting, sketch) plus unusual orientations.
+Not used for training or model selection. No ground-truth masks exist, so predicted class pixel shares are descriptive.
+
+01 Photorealistic modern office interior with two intricate mesh ergonomic chairs around a desk, a person seated typing, and a round wall clock above the monitor.
+02 Photorealistic European cobblestone street with a compact red car parked beside an outdoor cafe chair, a pedestrian walking past, and an ornate wrought-iron street clock.
+03 Photorealistic antique repair workshop where a clockmaker (person) leans over a wooden chair holding a large open-gear wall clock.
+04 Photorealistic low-angle worm's-eye view from floor level looking up through the thin wooden spindles of a Windsor chair toward a person standing under a ceiling clock.
+05 Photorealistic top-down bird's-eye drone view of a driveway with a silver car, a person unloading a folding lawn chair, and no clock present.
+06 Flat vector cartoon illustration of a yellow taxi car stopped beside a bus-stop bench chair with a commuter person looking up at an oversized cartoon clock.
+07 Expressive watercolour painting of a sunlit garden veranda with two wicker armchairs, a person reading in one chair, a vintage car in the background driveway, and a garden wall clock.
+08 High-contrast ink and charcoal architectural sketch of a railway waiting room with a row of spindled chairs, a lone traveller person, and a large station clock.
+09 Surrealist oil painting in bold geometric shapes featuring a tilted armchair resting on the roof of a classic car while a person holds a melting-style round clock.
+10 Stylized isometric 3D digital illustration of a garage studio containing a sports car, a swivel chair with thin chrome legs, a person standing, and a neon wall clock.
+
+What the images show where they differ from the prompts above (checked by eye after the run):
+01 Several other workers are visible in the background, although the prompt names one person.
+03 The clock the man holds is a closed dial, not an open-gear clock.
+04 The clock hangs on the wall, not from the ceiling.
+05 The person stands beside the blue folding chair rather than unloading it.
+06 The chair is a plain wooden chair on the pavement; there is no bus stop or bench.
+09 The clock the man holds is an ordinary round clock, not a melting one; the style is a geometric oil painting.
+10 The wall clock is a plain wall clock, not a neon one.
+02, 07 and 08 match their prompts.
