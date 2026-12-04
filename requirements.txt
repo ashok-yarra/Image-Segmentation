@@ -1,0 +1,12 @@
+# Lower bounds for the packages the notebook imports.
+# The notebook installs pycocotools when it is missing, and its environment cell
+# records the exact versions of every package in evidence/environment.json.
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+pillow>=10.0
+pycocotools>=2.0.7
+ipython>=7.34
